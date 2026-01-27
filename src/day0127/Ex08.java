@@ -7,9 +7,13 @@ public class Ex08 {
         // 문제: 1152번
         Scanner sc = new Scanner(System.in);
 
-        String str = sc.nextLine();
-        String[] resultStr = str.trim().split("\\s+");
+        String str = sc.nextLine().trim();
 
-        System.out.println(resultStr.length);
+        if (str.isEmpty()) {
+            System.out.println(0);
+        } else {
+            String[] resultStr = str.split("\\s+");
+            System.out.println(resultStr.length);
+        }
     }
 }
